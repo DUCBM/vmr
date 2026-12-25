@@ -1,0 +1,6 @@
+{
+  "name": "Marathon Homepage Wireframe",
+  "description": "Bản vẽ wireframe giao diện trang chủ VnExpress Marathon Nha Trang đen trắng tối giản theo thiết kế.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
